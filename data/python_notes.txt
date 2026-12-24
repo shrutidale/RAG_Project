@@ -1,0 +1,15 @@
+Python is a high-level, general-purpose programming language.
+Python supports object-oriented, functional, and procedural programming.
+
+FastAPI is a modern Python web framework used to build APIs.
+FastAPI supports asynchronous programming using async and await.
+Pydantic is used for data validation and settings management in Python applications.
+
+SQLAlchemy is a Python SQL toolkit and object relational mapper (ORM).
+It helps developers work with relational databases using Python objects.
+Alembic is a database migration tool commonly used with SQLAlchemy.
+
+Uvicorn is an ASGI server that can run FastAPI applications.
+RAG stands for Retrieval-Augmented Generation.
+A RAG system retrieves relevant information from an external knowledge source
+and provides that information to a language model as context before generation.
