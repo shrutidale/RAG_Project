@@ -9,7 +9,7 @@ from app.services.rag_service import rag_service
 
 app = FastAPI(
     title="My First RAG Application",
-    description="A beginner RAG API using FastAPI, ChromaDB, Sentence Transformers and Ollama.",
+    description="A beginner RAG API using FastAPI, Milvus, Sentence Transformers and Ollama.",
     version="1.0.0",
 )
 

@@ -1,9 +1,12 @@
 import ollama
 
-from app.core.config import LLM_MODEL
+from app.core.config import LLM_MODEL, OLLAMA_HOST
 from app.services.chunking import split_pdf_text, split_text
 from app.services.document_loader import extract_pdf_text, load_document
 from app.services.vector_store import vector_store
+
+ollama_client = ollama.Client(host=OLLAMA_HOST)
+
 
 class RAGService:
     def ingest_document(self, file_path: str) -> dict:
@@ -57,7 +60,7 @@ Never hallucinate or invent information. Give a clear and concise answer."""
 QUESTION:
 {question}"""
 
-        response = ollama.chat(
+        response = ollama_client.chat(
             model=LLM_MODEL,
             messages=[
                 {"role": "system", "content": system_prompt},
